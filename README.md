@@ -27,7 +27,7 @@ This project showcases a personal portfolio and resume page for **Muhammad Faisa
 ## 🛠️ Built With
 
 * **HTML5** (Pure structural markup)
-* **VS Code** (Code Editor)
+* **VS Code** (Code Editor) .
 
 ---
 
